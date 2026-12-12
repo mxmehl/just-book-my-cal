@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.3.1](https://github.com/mxmehl/just-book-my-cal/compare/v0.3.0...v0.3.1) (2026-12-12)
+
+
+### ⚙️ Chores
+
+* **deps:** lock file maintenance ([#26](https://github.com/mxmehl/just-book-my-cal/issues/26)) ([60e5bb4](https://github.com/mxmehl/just-book-my-cal/commit/60e5bb4c6b873ee2f32bac1c292c1c041e4f05cb))
+* **deps:** lock file maintenance ([#30](https://github.com/mxmehl/just-book-my-cal/issues/30)) ([5a311bf](https://github.com/mxmehl/just-book-my-cal/commit/5a311bf0a9fd85e44857bd422d6a84d6d71392a6))
+* **deps:** lock file maintenance ([#33](https://github.com/mxmehl/just-book-my-cal/issues/33)) ([b633a4e](https://github.com/mxmehl/just-book-my-cal/commit/b633a4e81796a6a1173a0e86f15ceeb6559936c7))
+* **deps:** update actions/create-github-app-token action to v3.4.0 ([#24](https://github.com/mxmehl/just-book-my-cal/issues/24)) ([a541520](https://github.com/mxmehl/just-book-my-cal/commit/a541520a31a29a9f707484c489965e5c10c00935))
+* **deps:** update astral-sh/setup-uv action to v10.4.0 ([#27](https://github.com/mxmehl/just-book-my-cal/issues/27)) ([b306818](https://github.com/mxmehl/just-book-my-cal/commit/b3068184d7f6334c36daeddd7a947d80d6476585))
+* **deps:** update astral-sh/setup-uv action to v10.4.1 ([#31](https://github.com/mxmehl/just-book-my-cal/issues/31)) ([3bdffbe](https://github.com/mxmehl/just-book-my-cal/commit/3bdffbe3920946624c4cb6b13935ab3a4b565813))
+* **deps:** update astral-sh/setup-uv action to v10.4.2 ([#32](https://github.com/mxmehl/just-book-my-cal/issues/32)) ([5eca0a2](https://github.com/mxmehl/just-book-my-cal/commit/5eca0a28ef67539d477ba5553ef95f5e6c635b76))
+* **deps:** update googleapis/release-please-action action to v5.0.1 ([#34](https://github.com/mxmehl/just-book-my-cal/issues/34)) ([1207492](https://github.com/mxmehl/just-book-my-cal/commit/120749242af46b2a01746c3bf10c0a2b5efe3dab))
+* **deps:** update zizmorcore/zizmor-action action to v0.9.1 ([#28](https://github.com/mxmehl/just-book-my-cal/issues/28)) ([f1368ec](https://github.com/mxmehl/just-book-my-cal/commit/f1368ec7b50567fefaf9bd3b09687ec7d7a96ffb))
+* **deps:** update zizmorcore/zizmor-action action to v0.9.2 ([#29](https://github.com/mxmehl/just-book-my-cal/issues/29)) ([9cf9866](https://github.com/mxmehl/just-book-my-cal/commit/9cf9866f23536c4eb25d76e40d46badb36b0bb2e))
+
 ## [0.3.0](https://github.com/mxmehl/just-book-my-cal/compare/v0.2.0...v0.3.0) (2026-11-20)
 
 
