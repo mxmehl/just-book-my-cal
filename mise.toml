@@ -6,7 +6,7 @@ use_versions_host_track = false
 
 [tools]
 python = "3.15"
-uv = "0.13"
+uv = "0.14.0"
 
 [vars]
 app_dir = "justbookmycal"
